@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <title>AnimeHub - Tienda de Figuras de Anime</title>
+</head>
+
+
+<body class="bg-dark">
+    <header class="p-3 mb-3 border-bottom bg-dark ">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"> <a
+                    href="/"
+                    class="text-white d-flex align-items-center mb-2 mb-lg-0 link-body-emphasis text-decoration-none">
+                    <span class="fs-5 fw-bold">🌸 AnimeHub</span> </a>
+                <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
+                    <li><a href="#" class="text-white nav-link px-2 link-info">Inicio</a></li>
+                    <li><a href="#" class="text-white nav-link px-2 link-info">Productos</a></li>
+                    <li><a href="#" class="text-white nav-link px-2 link-info">Categorías</a></li>
+                    <li><a href="#" class="text-white nav-link px-2 link-info">Contacto</a></li>
+                </ul>
+                <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search"> <input type="search"
+                        class="form-control" placeholder="Search..." aria-label="Search"> </form>
+                <div class="dropdown text-end"> <a href="#"
+                        class="d-block link-body-emphasis text-decoration-none dropdown-toggle"
+                        data-bs-toggle="dropdown" aria-expanded="false"> <img src="https://github.com/mdo.png" alt="mdo"
+                            width="32" height="32" class="rounded-circle"> </a>
+                    <ul class="dropdown-menu text-small">
+                        <li><a class="dropdown-item" href="#">New project...</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                        <li><a class="dropdown-item" href="#">Profile</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="#">Sign out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="bg-dark text-secondary px-4 py-5 text-center">
+        <div class="py-5">
+            <h1 class="display-5 fw-bold text-white">¡Bienvenido a AnimeHub!</h1>
+            <div class="col-lg-6 mx-auto">
+                <p class="fs-5 mb-4">Explora nuestra increíble colección de figuras de anime originales y auténticas.
+                    Desde los personajes más icónicos hasta las últimas series, tenemos todo lo que necesitas para
+                    completar tu colección de figuras de acción y estatuillas de anime.</p>
+                <div class="d-grid gap-2 d-sm-flex justify-content-sm-center"> <button type="button"
+                        class="btn btn-outline-info btn-lg px-4 me-sm-3 fw-bold">Explorar Tienda</button> <button
+                        type="button" class="btn btn-outline-light btn-lg px-4">Ver Ofertas</button> </div>
+            </div>
+        </div>
+    </div>
+    <div class="container px-4 py-5" id="custom-cards">
+        <h2 class="pb-2 border-bottom">Categorías Principales</h2>
+        <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+            <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                    style="background-image: url('https://images.unsplash.com/photo-1616661335194-c1f04b4b5c7d?w=500&h=300&fit=crop');">
+                    <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1">
+                        <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Acción Pura</h3>
+                        <ul class="d-flex list-unstyled mt-auto">
+                            <li class="me-auto"> <img src="https://github.com/twbs.png" alt="Bootstrap" width="32"
+                                    height="32" class="rounded-circle border border-white"> </li>
+                            <li class="d-flex align-items-center me-3"> <svg class="bi me-2" width="1em" height="1em"
+                                    role="img" aria-label="Tipo">
+                                    <use xlink:href="#geo-fill"></use>
+                                </svg> <small>Dragon Ball Z</small> </li>
+                            <li class="d-flex align-items-center"> <svg class="bi me-2" width="1em" height="1em"
+                                    role="img" aria-label="Stock">
+                                    <use xlink:href="#calendar3"></use>
+                                </svg> <small>En Stock</small> </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                    style="background-image: url('https://images.unsplash.com/photo-1535016120754-fd45c1d54fce?w=500&h=300&fit=crop');">
+                    <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1">
+                        <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Shounen Legendario</h3>
+                        <ul class="d-flex list-unstyled mt-auto">
+                            <li class="me-auto"> <img src="https://github.com/twbs.png" alt="Bootstrap" width="32"
+                                    height="32" class="rounded-circle border border-white"> </li>
+                            <li class="d-flex align-items-center me-3"> <svg class="bi me-2" width="1em" height="1em"
+                                    role="img" aria-label="Tipo">
+                                    <use xlink:href="#geo-fill"></use>
+                                </svg> <small>Naruto, One Piece</small> </li>
+                            <li class="d-flex align-items-center"> <svg class="bi me-2" width="1em" height="1em"
+                                    role="img" aria-label="Stock">
+                                    <use xlink:href="#calendar3"></use>
+                                </svg> <small>En Stock</small> </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                    style="background-image: url('https://images.unsplash.com/photo-1620239496406-91e83304b1d1?w=500&h=300&fit=crop');">
+                    <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1">
+                        <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Figuras Raras y Coleccionables</h3>
+                        <ul class="d-flex list-unstyled mt-auto">
+                            <li class="me-auto"> <img src="https://github.com/twbs.png" alt="Avatar" width="32"
+                                    height="32" class="rounded-circle border border-white"> </li>
+                            <li class="d-flex align-items-center me-3"> <svg class="bi me-2" width="1em" height="1em"
+                                    role="img" aria-label="Tipo">
+                                    <use xlink:href="#geo-fill"></use>
+                                </svg> <small>Ediciones Limitadas</small> </li>
+                            <li class="d-flex align-items-center"> <svg class="bi me-2" width="1em" height="1em"
+                                    role="img" aria-label="Stock">
+                                    <use xlink:href="#calendar3"></use>
+                                </svg> <small>Pocas Unidades</small> </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="album py-5 bg-body-tertiary">
+        <div class="container">
+            <h2 class="pb-3 mb-4">Productos Destacados</h2>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                <div class="col">
+                    <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail"
+                            class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                                dy=".3em">Goku Super Saiyan</text>
+                        </svg>
+                        <div class="card-body">
+                            <h5 class="card-title">Figura Goku Super Saiyan</h5>
+                            <p class="card-text">Figura articulada de 30cm de Goku en su forma Super Saiyan. Detalles
+                                increíbles y acabado premium.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group"> <button type="button"
+                                        class="btn btn-sm btn-outline-secondary">$45.99</button> <button type="button"
+                                        class="btn btn-sm btn-outline-success">Comprar</button> </div> <small
+                                    class="text-body-secondary">En Stock</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail"
+                            class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                                dy=".3em">Naruto Hokage</text>
+                        </svg>
+                        <div class="card-body">
+                            <h5 class="card-title">Naruto Hokage Premium</h5>
+                            <p class="card-text">Estatuilla de colección de Naruto en su forma de Hokage. Pintura
+                                detallada a mano.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group"> <button type="button"
+                                        class="btn btn-sm btn-outline-secondary">$38.50</button> <button type="button"
+                                        class="btn btn-sm btn-outline-success">Comprar</button> </div> <small
+                                    class="text-body-secondary">En Stock</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail"
+                            class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                                dy=".3em">One Piece Luffy</text>
+                        </svg>
+                        <div class="card-body">
+                            <h5 class="card-title">Luffy King of Pirates</h5>
+                            <p class="card-text">Figura articulada del Capitán Luffy con accesorios incluidos. Edición
+                                limitada.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group"> <button type="button"
+                                        class="btn btn-sm btn-outline-secondary">$52.99</button> <button type="button"
+                                        class="btn btn-sm btn-outline-success">Comprar</button> </div> <small
+                                    class="text-body-secondary">Pocas Unidades</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail"
+                            class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                                dy=".3em">Demon Slayer</text>
+                        </svg>
+                        <div class="card-body">
+                            <h5 class="card-title">Tanjiro & Nezuko Set</h5>
+                            <p class="card-text">Pack de dos figuras de Demon Slayer. Incluye base especial y accesorios
+                                temáticos.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group"> <button type="button"
+                                        class="btn btn-sm btn-outline-secondary">$68.99</button> <button type="button"
+                                        class="btn btn-sm btn-outline-success">Comprar</button> </div> <small
+                                    class="text-body-secondary">En Stock</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail"
+                            class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                                dy=".3em">My Hero Academia</text>
+                        </svg>
+                        <div class="card-body">
+                            <h5 class="card-title">Deku All Might Figure</h5>
+                            <p class="card-text">Figura coleccionable de Deku con todos sus accesorios de entrenamiento.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group"> <button type="button"
+                                        class="btn btn-sm btn-outline-secondary">$42.99</button> <button type="button"
+                                        class="btn btn-sm btn-outline-success">Comprar</button> </div> <small
+                                    class="text-body-secondary">En Stock</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail"
+                            class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                                dy=".3em">Attack on Titan</text>
+                        </svg>
+                        <div class="card-body">
+                            <h5 class="card-title">Eren Yeager Titan</h5>
+                            <p class="card-text">Figura especial de Eren en forma de titán. Detalles excepcionales y
+                                articulation premium.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group"> <button type="button"
+                                        class="btn btn-sm btn-outline-secondary">$59.99</button> <button type="button"
+                                        class="btn btn-sm btn-outline-success">Comprar</button> </div> <small
+                                    class="text-body-secondary">Pocas Unidades</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail"
+                            class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                                dy=".3em">Jujutsu Kaisen</text>
+                        </svg>
+                        <div class="card-body">
+                            <h5 class="card-title">Gojo Satoru Premium</h5>
+                            <p class="card-text">Figura exclusiva de Gojo Satoru. Incluye efectos especiales para el
+                                Dominio Infinito.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group"> <button type="button"
+                                        class="btn btn-sm btn-outline-secondary">$79.99</button> <button type="button"
+                                        class="btn btn-sm btn-outline-success">Comprar</button> </div> <small
+                                    class="text-body-secondary">Edición Limitada</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail"
+                            class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                                dy=".3em">Bleach Ichigo</text>
+                        </svg>
+                        <div class="card-body">
+                            <h5 class="card-title">Ichigo Bankai Form</h5>
+                            <p class="card-text">Figura articulada de Ichigo en forma Bankai. Espada Zangetsu incluida.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group"> <button type="button"
+                                        class="btn btn-sm btn-outline-secondary">$48.50</button> <button type="button"
+                                        class="btn btn-sm btn-outline-success">Comprar</button> </div> <small
+                                    class="text-body-secondary">En Stock</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="btn-group"> <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button> </div> <small
+                    class="text-body-secondary">9 mins</small>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="col">
+        <div class="card shadow-sm"> <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img card-img-top"
+                height="225" preserveAspectRatio="xMidYMid slice" role="img" width="100%"
+                xmlns="http://www.w3.org/2000/svg">
+                <title>Placeholder</title>
+                <rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef"
+                    dy=".3em">Thumbnail</text>
+            </svg>
+            <div class="card-body">
+                <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
+                    additional content. This content is a little bit longer.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group"> <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                        <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button> </div> <small
+                        class="text-body-secondary">9 mins</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    <div class="container p-3 my-3 border bg-light">
+        <h1 class="text-center">Planes de Membresía</h1>
+        <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm">
+                    <div class="card-header py-3">
+                        <h4 class="my-0 fw-normal">Básico</h4>
+                    </div>
+                    <div class="card-body">
+                        <h1 class="card-title pricing-card-title">Gratis<small
+                                class="text-body-secondary fw-light">Siempre</small>
+                        </h1>
+                        <ul class="list-unstyled mt-3 mb-4">
+                            <li>✓ Acceso a catálogo completo</li>
+                            <li>✓ Descuentos ocasionales</li>
+                            <li>✓ Soporte por email</li>
+                            <li>✓ Newsletter de ofertas</li>
+                        </ul> <button type="button" class="w-100 btn btn-lg btn-outline-primary">Registrarse</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm">
+                    <div class="card-header py-3">
+                        <h4 class="my-0 fw-normal">Premium</h4>
+                    </div>
+                    <div class="card-body">
+                        <h1 class="card-title pricing-card-title">$9.99<small
+                                class="text-body-secondary fw-light">/mes</small>
+                        </h1>
+                        <ul class="list-unstyled mt-3 mb-4">
+                            <li>✓ Descuentos del 15%</li>
+                            <li>✓ Acceso anticipado a lanzamientos</li>
+                            <li>✓ Soporte prioritario</li>
+                            <li>✓ Envío gratuito en órdenes</li>
+                        </ul> <button type="button" class="w-100 btn btn-lg btn-primary">Suscribirse Ahora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm border-primary">
+                    <div class="card-header py-3 text-bg-primary border-primary">
+                        <h4 class="my-0 fw-normal">Coleccionista VIP</h4>
+                    </div>
+                    <div class="card-body">
+                        <h1 class="card-title pricing-card-title">$24.99<small
+                                class="text-body-secondary fw-light">/mes</small>
+                        </h1>
+                        <ul class="list-unstyled mt-3 mb-4">
+                            <li>✓ Descuentos del 25%</li>
+                            <li>✓ Acceso a figuras exclusivas</li>
+                            <li>✓ Entrega express incluida</li>
+                            <li>✓ Asesoramiento personalizado</li>
+                        </ul> <button type="button" class="w-100 btn btn-lg btn-primary">Hazte Coleccionista</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class=" col-3 border border-2 border-info text-white text-center">
+            <h4 class="border border-2 border-white">Hola</h4>
+        </div>
+    </div>
+    <footer class="footer mt-auto py-3 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>🎌 AnimeHub</h5>
+                    <p class="text-body-secondary">Tu tienda de confianza para figuras de anime de alta calidad.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul class="list-unstyled text-body-secondary">
+                        <li><a href="#" class="text-decoration-none text-body-secondary">Sobre Nosotros</a></li>
+                        <li><a href="#" class="text-decoration-none text-body-secondary">Catálogo</a></li>
+                        <li><a href="#" class="text-decoration-none text-body-secondary">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Contacto</h5>
+                    <p class="text-body-secondary">
+                        Email: info@animehub.com<br>
+                        Teléfono: +1 (555) 123-4567<br>
+                        Horario: Lun-Vie 9AM-6PM
+                    </p>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center text-body-secondary">
+                <small>&copy; 2026 AnimeHub. Todos los derechos reservados.</small>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

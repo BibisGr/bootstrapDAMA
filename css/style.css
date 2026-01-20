@@ -1,0 +1,82 @@
+:root {
+    --Background: #eee;
+    --Primary: #007bff;
+    --Primary-Transparent: rgba(0, 123, 255, 0.1);
+    --Info: #17a2b8;
+    --Light: #f8f9fa;
+    --Dark: #343a40;
+    --fontPrincipal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --font-text: 'Arial', sans-serif;
+    --marginPrincipal: 20px;
+}
+
+body {
+    font-family: var(--fontPrincipal);
+}
+
+/* Estilos para tarjetas de productos */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+.card-title {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Botones personalizados */
+.btn-outline-success {
+    color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-outline-success:hover {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+/* Sección de encabezado */
+header {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #495057;
+}
+
+footer a:hover {
+    color: #0d6efd !important;
+}
+
+/* Sección de categorías */
+#custom-cards .card-cover {
+    transition: opacity 0.3s ease;
+}
+
+#custom-cards .card-cover:hover {
+    opacity: 0.9;
+}
+
+/* Animación de precios */
+.pricing-card-title {
+    color: #007bff;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-link {
+        font-size: 0.9rem;
+    }
+
+    .display-5 {
+        font-size: 2rem;
+    }
+}
